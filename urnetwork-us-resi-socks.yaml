@@ -1,11 +1,11 @@
-# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-11-29 19:00 弗吉尼亚 Windstream（出口 130.43.178.114）重抽成功；旧 RCN（出口 78.105.172.37）19:00 轮死亡）
+# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-11-30 22:00 弗吉尼亚 Windstream（出口 109.175.191.170）重抽成功；旧 Windstream（出口 130.43.178.114）22:00 轮死亡）
 # 失效按同流程重抽；完整链接不进聊天。
 proxies:
   - name: "US-Virginia-Windstream"
     type: socks5
-    server: crisp.bringyour.com
-    port: 7123
-    username: "06H2DTF53DQV6I8CS8PNKC8AJGQND8EJ8ODTB2KN2F78HG8EIE7L71S6OG"
+    server: fireside.bringyour.com
+    port: 7141
+    username: "06H2PJ3AMHLGF9245NN269K2LBD6CS168JTK6DJQ0U548I5H0JJ2SFM59S"
     password: "x"
     udp: true
 
