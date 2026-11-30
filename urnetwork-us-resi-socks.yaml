@@ -1,11 +1,11 @@
-# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-01 04:00 弗吉尼亚 RCN（出口 5.151.128.193）重抽成功；旧 Windstream（出口 109.175.191.170）03:00 轮死亡）
+# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-01 05:00 弗吉尼亚 RCN（出口 5.151.253.108）重抽成功；旧 RCN（出口 5.151.128.193）05:00 轮死亡）
 # 失效按同流程重抽；完整链接不进聊天。
 proxies:
   - name: "US-Virginia-RCN"
     type: socks5
     server: by-us-fmt-5-edge-3.bringyour.com
-    port: 7141
-    username: "06H2S88EJSJ341731RTQUKELB2C9MUO70274QPK15H6LO6E9EVNGUG4DFG"
+    port: 7165
+    username: "06H2SHHGKBIDM0KUBKIAF11MJEULSSJOJLCVRHPNJUKLQFDJGRGQJI25IG"
     password: "x"
     udp: true
 
