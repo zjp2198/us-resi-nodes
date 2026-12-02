@@ -1,4 +1,4 @@
-# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 02:00 威斯康星 Mount Pleasant Charter（出口 65.31.180.91）重抽成功；旧弗吉尼亚 Ashburn RCN（出口 78.105.172.170）02:00 轮因 ip-api proxy=true 标注翻转被换下）
+# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 02:00 威斯康星 Mount Pleasant Charter（出口 65.31.180.91）重抽成功；旧弗吉尼亚 Ashburn RCN 02:00 轮因 ip-api proxy=true 标注翻转被换下）
 # 失效按同流程重抽；完整链接不进聊天。
 proxies:
   - name: "US-Wisconsin-Charter"
