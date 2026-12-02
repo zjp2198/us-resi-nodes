@@ -1,11 +1,11 @@
-# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-02 13:00 弗吉尼亚 Ashburn RCN（出口 78.105.172.170）重抽成功；旧 RCN（出口 5.151.224.71）13:00 轮数据面退化）
+# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 02:00 威斯康星 Mount Pleasant Charter（出口 65.31.180.91）重抽成功；旧弗吉尼亚 Ashburn RCN（出口 78.105.172.170）02:00 轮因 ip-api proxy=true 标注翻转被换下）
 # 失效按同流程重抽；完整链接不进聊天。
 proxies:
-  - name: "US-Virginia-RCN"
+  - name: "US-Wisconsin-Charter"
     type: socks5
-    server: by-us-fmt-5-edge-3.bringyour.com
-    port: 7117
-    username: "06H3A9A59DJ9M7DRADMPSFBKT26QE6JH6S874BC7O24LMEG8N3V9SNUOBS"
+    server: by-us-fmt-5-edge-4.bringyour.com
+    port: 7129
+    username: "06H3FS1FT9E95A8JGJH0SK3TTC3NL017VDG0V0687Q7I5PS4BC3BQ067P8"
     password: "x"
     udp: true
 
@@ -13,7 +13,7 @@ proxy-groups:
   - name: "US-RESI"
     type: select
     proxies:
-      - US-Virginia-RCN
+      - US-Wisconsin-Charter
 
 rules:
   - MATCH,US-RESI
