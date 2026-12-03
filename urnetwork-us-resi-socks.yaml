@@ -1,4 +1,4 @@
-# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 14:00 弗吉尼亚 Glide Group（出口 109.175.204.167）重抽成功；旧威斯康星 Mount Pleasant Charter（出口 65.31.180.91）14:00 轮确认死亡）
+# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 14:00 弗吉尼亚 Glide Group（出口 109.175.204.167）重抽成功；旧威斯康星 Mount Pleasant Charter 14:00 轮确认死亡）
 # 失效按同流程重抽；完整链接不进聊天。
 proxies:
   - name: "US-Virginia-Glide"
