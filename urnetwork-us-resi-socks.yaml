@@ -1,11 +1,11 @@
-# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 02:00 威斯康星 Mount Pleasant Charter（出口 65.31.180.91）重抽成功；旧弗吉尼亚 Ashburn RCN 02:00 轮因 ip-api proxy=true 标注翻转被换下）
+# URnetwork 美国家宽 SOCKS5 节点（现 1 个，2026-12-03 14:00 弗吉尼亚 Glide Group（出口 109.175.204.167）重抽成功；旧威斯康星 Mount Pleasant Charter（出口 65.31.180.91）14:00 轮确认死亡）
 # 失效按同流程重抽；完整链接不进聊天。
 proxies:
-  - name: "US-Wisconsin-Charter"
+  - name: "US-Virginia-Glide"
     type: socks5
-    server: by-us-fmt-5-edge-4.bringyour.com
-    port: 7129
-    username: "06H3FS1FT9E95A8JGJH0SK3TTC3NL017VDG0V0687Q7I5PS4BC3BQ067P8"
+    server: by-us-fmt-5-edge-1.bringyour.com
+    port: 7171
+    username: "06H3L1QQS191NRMMUVDA307K26C7SLFAVHRNJHQJ455BIL7VPP4JDK3GNG"
     password: "x"
     udp: true
 
@@ -13,7 +13,7 @@ proxy-groups:
   - name: "US-RESI"
     type: select
     proxies:
-      - US-Wisconsin-Charter
+      - US-Virginia-Glide
 
 rules:
   - MATCH,US-RESI
